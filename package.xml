@@ -14,9 +14,13 @@
   <license>Apache-2.0</license>
 
   <buildtool_depend>cmake</buildtool_depend>
-  
-  <depend>gz-sim8</depend>
-  <depend>gz-plugin2</depend>
+
+  <depend>gz_sim</depend>
+  <depend>gz_plugin</depend>
+  <depend>gz_transport</depend>
+  <depend>gz_msgs</depend>
+  <depend>yaml-cpp</depend>
+  <depend>OpenMP</depend>
 
   <export>
     <build_type>cmake</build_type>
